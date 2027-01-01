@@ -519,7 +519,7 @@ def export_csv(model,path,overwrite=False):
     temp=Path(name)
     try:
         with os.fdopen(fd,'w',encoding='utf-8',newline='') as f:
-            writer=csv.writer(f)
+            writer=csv.writer(f,lineterminator='\n')
             writer.writerow(('shift_id','shift_name','start','end','role','slot','staff_id','staff_name','status','source'))
             for sid,job in sorted(model.shifts.items(),key=lambda x:(x[1].start,x[0])):
                 assigned=sorted(state.by_shift[sid])
