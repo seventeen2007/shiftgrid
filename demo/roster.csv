@@ -1,0 +1,12 @@
+shift_id,shift_name,start,end,role,slot,staff_id,staff_name,status,source
+S01,Senin kasir,2027-01-04T08:00,2027-01-04T12:00,cashier,1,A01,Ari,ASSIGNED,auto
+S01,Senin kasir,2027-01-04T08:00,2027-01-04T12:00,cashier,2,B02,Bela,ASSIGNED,manual
+S02,Senin stok,2027-01-04T08:00,2027-01-04T12:00,stock,1,C03,Candra,ASSIGNED,auto
+S03,Senin layanan,2027-01-04T13:00,2027-01-04T17:00,service,1,C03,Candra,ASSIGNED,auto
+S03,Senin layanan,2027-01-04T13:00,2027-01-04T17:00,service,2,D04,Dina,ASSIGNED,auto
+S04,Selasa kasir pagi,2027-01-05T08:00,2027-01-05T12:00,cashier,1,B02,Bela,ASSIGNED,auto
+S05,Selasa layanan sore,2027-01-05T13:00,2027-01-05T17:00,service,1,C03,Candra,ASSIGNED,auto
+S05,Selasa layanan sore,2027-01-05T13:00,2027-01-05T17:00,service,2,E05,Eka,ASSIGNED,auto
+S06,Selasa kasir sore,2027-01-05T13:00,2027-01-05T17:00,cashier,1,D04,Dina,ASSIGNED,auto
+S07,Minggu stok malam,2027-01-10T22:00,2027-01-11T02:00,stock,1,A01,Ari,ASSIGNED,auto
+S07,Minggu stok malam,2027-01-10T22:00,2027-01-11T02:00,stock,2,E05,Eka,ASSIGNED,auto
