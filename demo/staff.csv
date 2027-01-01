@@ -1,0 +1,6 @@
+staff_id,name,roles,max_weekly_hours
+A01,Ari,cashier|stock,24
+B02,Bela,cashier,24
+C03,Candra,stock|service,24
+D04,Dina,service|cashier,20
+E05,Eka,stock|service,24
