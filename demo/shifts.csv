@@ -1,0 +1,8 @@
+shift_id,name,start,end,role,required
+S01,Senin kasir,2027-01-04T08:00,2027-01-04T12:00,cashier,2
+S02,Senin stok,2027-01-04T08:00,2027-01-04T12:00,stock,1
+S03,Senin layanan,2027-01-04T13:00,2027-01-04T17:00,service,2
+S04,Selasa kasir pagi,2027-01-05T08:00,2027-01-05T12:00,cashier,1
+S05,Selasa layanan sore,2027-01-05T13:00,2027-01-05T17:00,service,2
+S06,Selasa kasir sore,2027-01-05T13:00,2027-01-05T17:00,cashier,1
+S07,Minggu stok malam,2027-01-10T22:00,2027-01-11T02:00,stock,2
